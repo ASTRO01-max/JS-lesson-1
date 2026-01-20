@@ -1,0 +1,31 @@
+Javascript ga kirish
+
+Javascript websaytimizni asosiy qismlaridan biri, unda saytimizni funksionalniy qilishimiz mumkin.
+masalan tungi kunduzgi rejim, tilni o'zgartirish.
+
+promptlar:
+    console.log() - xatoliklar va natijalarni oldindan ko'rish uchun ishlatilinadi.
+    alert() - saytda xabarnoma berish uchun ishlatilinadi.
+    prompt() - inpuli xabarnoma
+
+o'zgaruvchilar end(variables) - let, const, var
+    let - bu o'zgaruvchi va o'zida qiymat saqlaydi o'zgartiradi
+        misol: let yosh = 12
+                let -> o'zgaruvchi
+                yosh -> class
+                12 -> qiymat
+        letni qyimatini o'zgartirish uchun qayta let yozish shart emas
+            misol: yosh = 13 
+                natijasini ko'rish uchun esa: console.log(yosh)
+
+    const - bu o'zgaruvchi o'zida qiymat saqlaydi lekin o'zgas
+        eslatma: agar constantni o'zgartirmoqchi bo'lsak TypeError beradi. bu xatolik turi
+        msiol: const yili = 2000
+               yili = 2003
+               alert(yili)
+
+               natija: TypeError chiqadi
+
+    var - bu 
+
+
